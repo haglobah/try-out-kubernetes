@@ -47,6 +47,13 @@
             }
           ];
           packages = [
+            (pkgs.python3.withPackages (pp: [
+              pp.flask
+            ]))
+            pkgs.minikube
+            pkgs.kubectl
+            pkgs.k9s
+            pkgs.kind
           ];
           commands = [
             {
